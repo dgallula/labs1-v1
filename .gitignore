@@ -1,0 +1,57 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.key
+
+# API Keys and credentials
+OPENAI_API_KEY
+openai_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Generated files
+generated_code.py
+generated_tests.py
+*.log
+logs/
+
+# Output directories
+generated_output/
+output/
